@@ -1,0 +1,47 @@
+{
+  "name": "ai-solemate-backend",
+  "description": "Backend API for AI Solemate eCommerce",
+  "keywords": [
+    "ecommerce",
+    "ai",
+    "nodejs",
+    "express"
+  ],
+  "author": "Bang",
+  "license": "MIT",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "lint": "eslint src",
+    "format": "prettier --write src/**/*.{js}",
+    "seed": "node data/seed.js"
+  },
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "openai": "^5.21.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "eslint": "^9.35.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-jest": "^29.0.1",
+    "globals": "^16.4.0",
+    "jest": "^30.1.3",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "supertest": "^7.1.4"
+  }
+}
